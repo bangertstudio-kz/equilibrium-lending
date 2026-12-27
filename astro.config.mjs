@@ -4,7 +4,7 @@ import { defineConfig } from 'astro/config';
 // Same URL scheme as bangertstudio.kz: Russian at "/", other languages
 // under a prefix, no Accept-Language redirect.
 export default defineConfig({
-  site: 'https://equilibrium.bangertstudio.kz',
+  site: 'https://equilibrium.com.kz',
   trailingSlash: 'never',
   i18n: {
     locales: ['ru', 'en', 'kk', 'pt', 'es', 'meow'],
