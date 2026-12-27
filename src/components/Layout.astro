@@ -29,6 +29,7 @@ const anchor = (id: string) => (page ? `${home}#${id}` : `#${id}`);
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="msvalidate.01" content="5379340A4808321C1C66A5A2CD070716" />
     <link rel="canonical" href={canonical} />
     {INDEXED_LOCALES.map((alt) => <link rel="alternate" hreflang={alt} href={site + pathFor(alt, page)} />)}
     {locale === 'meow' && <meta name="robots" content="noindex" />}
