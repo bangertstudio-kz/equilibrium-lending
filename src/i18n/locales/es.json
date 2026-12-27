@@ -14,11 +14,11 @@
   },
   "hero": {
     "title": "Tareas en un calendario, una lista, un kanban y un grafo",
-    "lead": "Un conjunto de tareas y cuatro formas de verlo. Además, una IA que funciona en tu dispositivo: di «planifica mañana» y ella reparte el día en tareas.",
+    "lead": "Un conjunto de tareas y ocho formas de verlo. Además, una IA que funciona en tu dispositivo: di «planifica mañana» y ella reparte el día en tareas.",
     "web": "Probar en el navegador",
     "note": "Gratis. Sin cuenta. Tus datos se quedan en el dispositivo.",
-    "phoneAlt": "Pantalla del calendario en la app",
-    "desktopAlt": "Grafo de tareas enlazadas en la app para Mac",
+    "phoneAlt": "Lista de tareas por días en la app para iPhone",
+    "desktopAlt": "Estadísticas en la app para Mac",
     "web_platform": "Web",
     "platforms": "Disponible en"
   },
@@ -53,11 +53,11 @@
     "domain": "Dominio"
   },
   "views": {
-    "eyebrow": "Seis vistas",
+    "eyebrow": "Ocho vistas",
     "title": "Las mismas tareas, distintos ángulos",
     "lead": "Activa solo las pestañas que necesitas. Arrastra una tarea en el kanban y su estado cambia en la lista y su color en el calendario.",
     "calendar": "Un mes con los nombres de las tareas dentro de los días. Toca un día y abajo verás su agenda.",
-    "list": "Búsqueda, filtros por estado y prioridad, y tareas nuevas desde el propio buscador.",
+    "list": "Las tareas van por días, con las horas libres entre ellas. Con búsqueda y filtros por estado y prioridad.",
     "kanban": "Columnas propias para cada proyecto, con tarjetas que arrastras entre ellas.",
     "graph": "Grafo",
     "graphText": "Las tareas enlazadas forman una red: ves qué depende de qué y dónde se atascó la cadena.",
@@ -69,7 +69,17 @@
     "timeline": "Línea de tiempo",
     "timelineText": "Tareas como barras en un eje de tiempo, en carriles por objetivo, estado, prioridad o proyecto. Arrastra una barra para mover la tarea, o su borde para alargar el plazo. Pellizca para pasar de horas a un mes.",
     "timelineAlt": "Línea de tiempo de una semana con tareas en carriles por objetivo",
-    "timelineNoGoal": "Sin objetivo"
+    "timelineNoGoal": "Sin objetivo",
+    "free": "2 horas libres",
+    "today": "Hoy",
+    "matrix": "Matriz",
+    "matrixText": "Lo importante y lo urgente en cuatro cuadrantes. Ves qué hacer primero y qué descartar.",
+    "q1": "Hacer",
+    "q2": "Planificar",
+    "q3": "Delegar",
+    "q4": "Eliminar",
+    "stats": "Estadísticas",
+    "statsText": "Cuánto has hecho en una semana, un mes o un año, qué días tienen más tareas y qué está atrasado."
   },
   "ai": {
     "eyebrow": "IA en el dispositivo",
@@ -112,7 +122,7 @@
   },
   "final": {
     "title": "Empieza con un proyecto",
-    "lead": "Crea un proyecto, añade un par de tareas por voz y míralas en las cuatro vistas."
+    "lead": "Crea un proyecto, añade un par de tareas y míralas desde todos los ángulos."
   },
   "footer": {
     "support": "Soporte",
@@ -305,5 +315,15 @@
     "windowsTip": "Si Windows muestra «Windows protegió su PC», haga clic en «Más información» → «Ejecutar de todas formas». Pasa con apps de desarrolladores pequeños.",
     "allPlatforms": "Todas las plataformas",
     "yours": "Tu sistema"
+  },
+  "extras": {
+    "eyebrow": "Siempre a mano",
+    "title": "También fuera de la app",
+    "f1t": "Widgets",
+    "f1": "Las tareas de hoy, la semana, los objetivos y añadir rápido en la pantalla del iPhone, iPad y Mac.",
+    "f2t": "Repeticiones",
+    "f2": "Cada día, semana, mes o año. O a tu ritmo, por ejemplo cada tres días.",
+    "f3t": "Recordatorios",
+    "f3": "El aviso llega a su hora, sin necesidad de internet."
   }
 }

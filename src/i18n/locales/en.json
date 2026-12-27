@@ -14,11 +14,11 @@
   },
   "hero": {
     "title": "Tasks in a calendar, a list, a kanban and a graph",
-    "lead": "One set of tasks, four ways to look at it. Plus an AI that runs right on your device: say “plan tomorrow” and it lays the day out as tasks.",
+    "lead": "One set of tasks, eight ways to look at it. Plus an AI that runs right on your device: say “plan tomorrow” and it lays the day out as tasks.",
     "web": "Try in browser",
     "note": "Free. No account. Your data stays on your device.",
-    "phoneAlt": "Calendar screen in the app",
-    "desktopAlt": "Graph of linked tasks in the Mac app",
+    "phoneAlt": "Task list by day in the iPhone app",
+    "desktopAlt": "Statistics in the Mac app",
     "web_platform": "Web",
     "platforms": "Available on"
   },
@@ -53,11 +53,11 @@
     "domain": "Domain"
   },
   "views": {
-    "eyebrow": "Six views",
+    "eyebrow": "Eight views",
     "title": "The same tasks from different angles",
     "lead": "Turn on only the tabs you need. Drag a task on the kanban, and its status changes in the list and its color in the calendar.",
     "calendar": "A month with task names right in the days. Tap a day to see its schedule below.",
-    "list": "Search, filters by status and priority, and new tasks straight from the search field.",
+    "list": "Tasks go day by day, with the free hours between them. Search and filter by status and priority.",
     "kanban": "Your own columns for every project, with cards you drag between them.",
     "graph": "Graph",
     "graphText": "Linked tasks form a network: you see what depends on what and where a chain is stuck.",
@@ -69,7 +69,17 @@
     "timeline": "Timeline",
     "timelineText": "Tasks as bars on a time axis, in lanes by goal, status, priority or project. Drag a bar to move a task, or its edge to stretch the deadline. Pinch to zoom from hours to a month.",
     "timelineAlt": "A week timeline with tasks in goal lanes",
-    "timelineNoGoal": "No goal"
+    "timelineNoGoal": "No goal",
+    "free": "2 hours free",
+    "today": "Today",
+    "matrix": "Matrix",
+    "matrixText": "Important and urgent tasks in four quadrants. See what to do first and what to drop.",
+    "q1": "Do",
+    "q2": "Schedule",
+    "q3": "Delegate",
+    "q4": "Drop",
+    "stats": "Statistics",
+    "statsText": "How much you finished in a week, a month or a year, your busiest days and what is overdue."
   },
   "ai": {
     "eyebrow": "On-device AI",
@@ -112,7 +122,7 @@
   },
   "final": {
     "title": "Start with one project",
-    "lead": "Create a project, add a couple of tasks by voice and look at them in four views."
+    "lead": "Create a project, add a couple of tasks and look at them from every side."
   },
   "footer": {
     "support": "Support",
@@ -305,5 +315,15 @@
     "windowsTip": "If Windows says “Windows protected your PC”, click “More info” → “Run anyway”. This happens with apps from small developers.",
     "allPlatforms": "All platforms",
     "yours": "Your system"
+  },
+  "extras": {
+    "eyebrow": "Always at hand",
+    "title": "Beyond the app itself",
+    "f1t": "Widgets",
+    "f1": "Today’s tasks, your week, goals and quick add on the screen of your iPhone, iPad and Mac.",
+    "f2t": "Repeats",
+    "f2": "Every day, week, month or year. Or your own step, like every three days.",
+    "f3t": "Reminders",
+    "f3": "A notification arrives at the right time, no internet needed."
   }
 }
