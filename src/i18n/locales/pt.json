@@ -210,7 +210,7 @@
       {
         "h": "Análise de utilização",
         "p": [
-          "Para perceber que funcionalidades são usadas e encontrar falhas, a app envia eventos de utilização para o AppMetrica (Yandex) e o Amplitude. Um evento indica que uma ação aconteceu, por exemplo que um ecrã foi aberto ou uma tarefa foi criada, juntamente com dados técnicos: modelo do dispositivo, sistema operativo, versão da app e idioma. Os eventos estão associados a um identificador aleatório, não ao seu nome nem ao seu email.",
+          "Para perceber que funcionalidades são usadas e encontrar falhas, a app envia eventos de utilização para o AppMetrica (Yandex), o Amplitude e a Meta. Um evento indica que uma ação aconteceu, por exemplo que um ecrã foi aberto ou uma tarefa foi criada, juntamente com dados técnicos: modelo do dispositivo, sistema operativo, versão da app e idioma. Os eventos estão associados a um identificador aleatório, não ao seu nome nem ao seu email.",
           "Os eventos não contêm o texto das suas tarefas, notas ou chats."
         ]
       },

@@ -210,7 +210,7 @@
       {
         "h": "Usage analytics",
         "p": [
-          "To understand which features are used and to find crashes, the app sends usage events to AppMetrica (Yandex) and Amplitude. An event says that an action happened, for example that a screen was opened or a task was created, together with technical details: device model, operating system, app version and language. Events are linked to a random identifier, not to your name or email.",
+          "To understand which features are used and to find crashes, the app sends usage events to AppMetrica (Yandex), Amplitude and Meta. An event says that an action happened, for example that a screen was opened or a task was created, together with technical details: device model, operating system, app version and language. Events are linked to a random identifier, not to your name or email.",
           "Events do not contain the text of your tasks, notes or chats."
         ]
       },
