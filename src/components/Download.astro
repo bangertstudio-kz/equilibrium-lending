@@ -11,7 +11,7 @@ const globe = '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" s
 const items = [
   { os: 'ios', ...m.items.ios, icon: icons.apple, href: links.appStore, external: true },
   { os: 'mac', ...m.items.mac, icon: icons.apple, href: links.appStore, external: true },
-  { os: 'windows', ...m.items.windows, icon: icons.windows, href: links.windows, external: false },
+  { os: 'windows', ...m.items.windows, icon: icons.windows, href: links.windows, external: true },
   { os: 'web', ...m.items.web, icon: globe, href: links.web, external: true },
 ];
 ---
@@ -35,7 +35,6 @@ const items = [
     ))}
   </ul>
 
-  <p class="muted tip">{m.windowsTip}</p>
 </DocPage>
 
 <script>
@@ -62,7 +61,6 @@ const items = [
     font-size: 12px; font-weight: 600; vertical-align: middle; margin-left: 6px;
     padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
   }
-  .tip { margin-top: 24px; font-size: 14px; }
   @media (max-width: 560px) {
     .platform-list .card { grid-template-columns: 32px 1fr; }
     .platform-list .btn { grid-column: 1 / -1; }

@@ -304,7 +304,7 @@
       "windows": {
         "name": "Windows",
         "note": "Windows 10 and 11, 64-bit",
-        "action": "Download installer"
+        "action": "Open in Microsoft Store"
       },
       "web": {
         "name": "Browser",
@@ -312,7 +312,6 @@
         "action": "Open web version"
       }
     },
-    "windowsTip": "If Windows says “Windows protected your PC”, click “More info” → “Run anyway”. This happens with apps from small developers.",
     "allPlatforms": "All platforms",
     "yours": "Your system"
   },

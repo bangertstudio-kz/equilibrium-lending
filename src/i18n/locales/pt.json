@@ -304,7 +304,7 @@
       "windows": {
         "name": "Windows",
         "note": "Windows 10 e 11, 64 bits",
-        "action": "Descarregar instalador"
+        "action": "Abrir na Microsoft Store"
       },
       "web": {
         "name": "Navegador",
@@ -312,7 +312,6 @@
         "action": "Abrir versão web"
       }
     },
-    "windowsTip": "Se o Windows mostrar «O Windows protegeu o seu PC», clique em «Mais informações» → «Executar mesmo assim». Acontece com apps de pequenos programadores.",
     "allPlatforms": "Todas as plataformas",
     "yours": "O seu sistema"
   },
